@@ -11,18 +11,18 @@ The project focuses on creating a smooth, minimal and responsive fitness experie
 <p align="center">
   <img
     src="https://github.com/Mahed420/run_mate/blob/master/lib/screenshots/runmate1.png?raw=true"
-    alt="RunMate UI Preview"
-    width="900"
+    alt="RunMate Dashboard"
+    width="250"
   />
   <img
     src="https://github.com/Mahed420/run_mate/blob/master/lib/screenshots/runmate2.png?raw=true"
-    alt="RunMate UI Preview"
-    width="900"
+    alt="RunMate Challenge"
+    width="250"
   />
   <img
     src="https://github.com/Mahed420/run_mate/blob/master/lib/screenshots/runmate3.png?raw=true"
-    alt="RunMate UI Preview"
-    width="900"
+    alt="RunMate Running"
+    width="250"
   />
 </p>
 
