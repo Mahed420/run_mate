@@ -1,17 +1,106 @@
-# run_mate
+# 🏃 RunMate — Fitness & Running App UI
 
-A new Flutter project.
+RunMate is a modern and clean **Fitness & Running Mobile App UI** built with **Flutter & Dart**.
 
-## Getting Started
+The project focuses on creating a smooth, minimal and responsive fitness experience with activity tracking, running challenges, team features and running route screens.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 📱 Preview
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+<p align="center">
+  <img src="screenshots/runmate1.png" alt="RunMate UI Preview" width="900"/>
+</p>
+<p align="center">
+  <img src="screenshots/runmate2.png" alt="RunMate UI Preview" width="900"/>
+</p>
+<p align="center">
+  <img src="screenshots/runmate3.png" alt="RunMate UI Preview" width="900"/>
+</p>
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## ✨ Features
+
+- 🏃 Modern running app interface
+- 📊 Activity & fitness statistics
+- 👣 Steps tracking UI
+- ❤️ Heart rate monitoring UI
+- 🔥 Calorie tracking UI
+- 🎯 Running challenge system
+- 👥 Team & friends section
+- 🗺️ Running route/map interface
+- 📍 Distance tracking
+- ⏱️ Running timer controls
+- ▶️ Play / Pause running control
+- 📱 Responsive Flutter UI
+- 🎨 Clean and minimal design
+- ⚡ Smooth interactive components
+
+---
+
+## 🖥️ Screens
+
+### 🏠 Dashboard
+
+The dashboard provides a quick overview of the user's daily fitness activity.
+
+- Steps
+- Heart rate
+- Calories
+- Daily activity graph
+- Activity history
+- Navigation controls
+
+---
+
+### 🎯 Challenge
+
+The challenge screen allows users to explore their running progress and challenges.
+
+- Running challenge
+- Level progression
+- Challenge progress
+- Team members
+- Friends section
+- Nearby running locations
+
+---
+
+### 🗺️ Running
+
+The running screen provides a dedicated interface for tracking an active run.
+
+- Distance
+- Heart rate
+- Calories
+- Running time
+- Route visualization
+- Start / Pause / Stop controls
+- Map-style interface
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Usage |
+|------------|-------|
+| Flutter | Mobile UI development |
+| Dart | Programming language |
+| Material Design | UI components |
+| CustomPainter | Map & custom graphics |
+| Responsive Layout | Multiple screen sizes |
+
+---
+
+## 📂 Project Structure
+
+```text
+lib/
+│
+├── main.dart
+│
+└── ...
+    
+screenshots/
+└── runmate_ui.png
